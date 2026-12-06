@@ -1,0 +1,714 @@
+Test Case 1: Driving Forward and Stopping within 60cm of Object
+
+Run_1 (Very Close to Complete)
+
+Left Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Right Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1590 us
+ Right: 1590 us
+
+Left Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Right Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1815 us
+ Right: 1801 us
+
+Left Encoder:
+ Counts: 266
+ Distance: 0.26 m
+ Speed: 0.26 m/s
+Right Encoder:
+ Counts: 254
+ Distance: 0.24 m
+ Speed: 0.24 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1826 us
+ Right: 1812 us
+
+Left Encoder:
+ Counts: 797
+ Distance: 0.77 m
+ Speed: 0.51 m/s
+Right Encoder:
+ Counts: 780
+ Distance: 0.75 m
+ Speed: 0.51 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 74.7 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 1359
+ Distance: 1.31 m
+ Speed: 0.54 m/s
+Right Encoder:
+ Counts: 1336
+ Distance: 1.28 m
+ Speed: 0.53 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 88.8 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 1931
+ Distance: 1.86 m
+ Speed: 0.55 m/s
+Right Encoder:
+ Counts: 1901
+ Distance: 1.83 m
+ Speed: 0.54 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 90.2 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 2496
+ Distance: 2.40 m
+ Speed: 0.54 m/s
+Right Encoder:
+ Counts: 2460
+ Distance: 2.36 m
+ Speed: 0.54 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 271.3 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 3086
+ Distance: 2.97 m
+ Speed: 0.57 m/s
+Right Encoder:
+ Counts: 3044
+ Distance: 2.93 m
+ Speed: 0.56 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 77.7 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 3657
+ Distance: 3.51 m
+ Speed: 0.55 m/s
+Right Encoder:
+ Counts: 3611
+ Distance: 3.47 m
+ Speed: 0.54 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 145.3 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 4215
+ Distance: 4.05 m
+ Speed: 0.54 m/s
+Right Encoder:
+ Counts: 4165
+ Distance: 4.00 m
+ Speed: 0.53 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 333.7 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 4781
+ Distance: 4.60 m
+ Speed: 0.54 m/s
+Right Encoder:
+ Counts: 4727
+ Distance: 4.54 m
+ Speed: 0.54 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 219.1 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 5357
+ Distance: 5.15 m
+ Speed: 0.55 m/s
+Right Encoder:
+ Counts: 5296
+ Distance: 5.09 m
+ Speed: 0.55 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 5953
+ Distance: 5.72 m
+ Speed: 0.57 m/s
+Right Encoder:
+ Counts: 5886
+ Distance: 5.66 m
+ Speed: 0.57 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 113.0 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 6525
+ Distance: 6.27 m
+ Speed: 0.55 m/s
+Right Encoder:
+ Counts: 6449
+ Distance: 6.20 m
+ Speed: 0.54 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 167.5 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 7098
+ Distance: 6.82 m
+ Speed: 0.55 m/s
+Right Encoder:
+ Counts: 7018
+ Distance: 6.75 m
+ Speed: 0.55 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 125.0 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 7678
+ Distance: 7.38 m
+ Speed: 0.56 m/s
+Right Encoder:
+ Counts: 7594
+ Distance: 7.30 m
+ Speed: 0.55 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 8283
+ Distance: 7.96 m
+ Speed: 0.58 m/s
+Right Encoder:
+ Counts: 8197
+ Distance: 7.88 m
+ Speed: 0.58 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 77.1 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 8860
+ Distance: 8.52 m
+ Speed: 0.55 m/s
+Right Encoder:
+ Counts: 8767
+ Distance: 8.43 m
+ Speed: 0.55 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 109.3 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 9456
+ Distance: 9.09 m
+ Speed: 0.57 m/s
+Right Encoder:
+ Counts: 9358
+ Distance: 8.99 m
+ Speed: 0.57 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 70.5 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 10020
+ Distance: 9.63 m
+ Speed: 0.54 m/s
+Right Encoder:
+ Counts: 9913
+ Distance: 9.53 m
+ Speed: 0.53 m/s
+Ultrasonics:
+ US1: 273.9 cm
+ US2: 182.0 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 10572
+ Distance: 10.16 m
+ Speed: 0.53 m/s
+Right Encoder:
+ Counts: 10459
+ Distance: 10.05 m
+ Speed: 0.52 m/s
+Ultrasonics:
+ US1: 194.1 cm
+ US2: 58.1 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 11136
+ Distance: 10.70 m
+ Speed: 0.54 m/s
+Right Encoder:
+ Counts: 11018
+ Distance: 10.59 m
+ Speed: 0.54 m/s
+Ultrasonics:
+ US1: 140.7 cm
+ US2: 79.4 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+Left Encoder:
+ Counts: 11702
+ Distance: 11.25 m
+ Speed: 0.54 m/s
+Right Encoder:
+ Counts: 11582
+ Distance: 11.13 m
+ Speed: 0.54 m/s
+Ultrasonics:
+ US1: 113.9 cm
+ US2: 70.9 cm
+Motor PWM:
+ Left: 1920 us
+ Right: 1900 us
+
+ Complete Stop Triggered 
+
+
+Run_6 30/11 Data PL - Battery
+Left Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Right Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1590 us
+ Right: 1590 us
+
+Left Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Right Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1793 us
+ Right: 1815 us
+
+Left Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Right Encoder:
+ Counts: 0
+ Distance: 0.00 m
+ Speed: 0.00 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 220
+ Distance: 0.21 m
+ Speed: 0.21 m/s
+Right Encoder:
+ Counts: 213
+ Distance: 0.20 m
+ Speed: 0.20 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 74.4 cm
+Motor PWM:
+ Left: 1788 us
+ Right: 1810 us
+
+Left Encoder:
+ Counts: 751
+ Distance: 0.72 m
+ Speed: 0.51 m/s
+Right Encoder:
+ Counts: 741
+ Distance: 0.71 m
+ Speed: 0.51 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 1353
+ Distance: 1.30 m
+ Speed: 0.58 m/s
+Right Encoder:
+ Counts: 1341
+ Distance: 1.29 m
+ Speed: 0.58 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 98.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 1941
+ Distance: 1.87 m
+ Speed: 0.57 m/s
+Right Encoder:
+ Counts: 1932
+ Distance: 1.86 m
+ Speed: 0.57 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 382.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 2551
+ Distance: 2.45 m
+ Speed: 0.59 m/s
+Right Encoder:
+ Counts: 2541
+ Distance: 2.44 m
+ Speed: 0.59 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 3177
+ Distance: 3.05 m
+ Speed: 0.60 m/s
+Right Encoder:
+ Counts: 3164
+ Distance: 3.04 m
+ Speed: 0.60 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 3791
+ Distance: 3.64 m
+ Speed: 0.59 m/s
+Right Encoder:
+ Counts: 3776
+ Distance: 3.63 m
+ Speed: 0.59 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 4408
+ Distance: 4.24 m
+ Speed: 0.59 m/s
+Right Encoder:
+ Counts: 4392
+ Distance: 4.22 m
+ Speed: 0.59 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 4998
+ Distance: 4.80 m
+ Speed: 0.57 m/s
+Right Encoder:
+ Counts: 4980
+ Distance: 4.79 m
+ Speed: 0.57 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 5601
+ Distance: 5.38 m
+ Speed: 0.58 m/s
+Right Encoder:
+ Counts: 5582
+ Distance: 5.36 m
+ Speed: 0.58 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 138.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 6209
+ Distance: 5.97 m
+ Speed: 0.58 m/s
+Right Encoder:
+ Counts: 6187
+ Distance: 5.95 m
+ Speed: 0.58 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 347.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 6787
+ Distance: 6.52 m
+ Speed: 0.56 m/s
+Right Encoder:
+ Counts: 6763
+ Distance: 6.50 m
+ Speed: 0.55 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 7384
+ Distance: 7.10 m
+ Speed: 0.57 m/s
+Right Encoder:
+ Counts: 7359
+ Distance: 7.07 m
+ Speed: 0.57 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 8004
+ Distance: 7.69 m
+ Speed: 0.60 m/s
+Right Encoder:
+ Counts: 7978
+ Distance: 7.67 m
+ Speed: 0.59 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 8634
+ Distance: 8.30 m
+ Speed: 0.61 m/s
+Right Encoder:
+ Counts: 8606
+ Distance: 8.27 m
+ Speed: 0.60 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 999.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 9231
+ Distance: 8.87 m
+ Speed: 0.57 m/s
+Right Encoder:
+ Counts: 9201
+ Distance: 8.84 m
+ Speed: 0.57 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 96.0 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 9831
+ Distance: 9.45 m
+ Speed: 0.58 m/s
+Right Encoder:
+ Counts: 9798
+ Distance: 9.42 m
+ Speed: 0.57 m/s
+Ultrasonics:
+ US1: 283.5 cm
+ US2: 195.1 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 10453
+ Distance: 10.05 m
+ Speed: 0.60 m/s
+Right Encoder:
+ Counts: 10420
+ Distance: 10.01 m
+ Speed: 0.60 m/s
+Ultrasonics:
+ US1: 999.0 cm
+ US2: 224.9 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 11058
+ Distance: 10.63 m
+ Speed: 0.58 m/s
+Right Encoder:
+ Counts: 11024
+ Distance: 10.60 m
+ Speed: 0.58 m/s
+Ultrasonics:
+ US1: 172.2 cm
+ US2: 69.5 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 11658
+ Distance: 11.20 m
+ Speed: 0.58 m/s
+Right Encoder:
+ Counts: 11624
+ Distance: 11.17 m
+ Speed: 0.58 m/s
+Ultrasonics:
+ US1: 317.6 cm
+ US2: 76.6 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+Left Encoder:
+ Counts: 12219
+ Distance: 11.74 m
+ Speed: 0.54 m/s
+Right Encoder:
+ Counts: 12187
+ Distance: 11.71 m
+ Speed: 0.54 m/s
+Ultrasonics:
+ US1: 104.4 cm
+ US2: 23.6 cm
+Motor PWM:
+ Left: 1888 us
+ Right: 1920 us
+
+ Complete Stop Triggered 

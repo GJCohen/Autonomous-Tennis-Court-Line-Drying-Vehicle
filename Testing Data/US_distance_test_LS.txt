@@ -1,0 +1,407 @@
+No echo received
+No echo received
+No echo received
+No echo received
+36 in, 93 cm
+14 in, 37 cm
+12 in, 32 cm
+11 in, 30 cm
+11 in, 28 cm
+10 in, 27 cm
+10 in, 25 cm
+9 in, 24 cm
+9 in, 23 cm
+8 in, 21 cm
+7 in, 19 cm
+6 in, 17 cm
+5 in, 14 cm
+4 in, 11 cm
+3 in, 9 cm
+3 in, 8 cm
+2 in, 6 cm
+2 in, 6 cm
+2 in, 6 cm
+2 in, 5 cm
+2 in, 5 cm
+2 in, 5 cm
+2 in, 5 cm
+2 in, 5 cm
+2 in, 5 cm
+2 in, 5 cm
+1 in, 4 cm
+1 in, 4 cm
+2 in, 5 cm
+2 in, 5 cm
+2 in, 6 cm
+2 in, 6 cm
+2 in, 6 cm
+2 in, 6 cm
+2 in, 6 cm
+2 in, 7 cm
+3 in, 8 cm
+3 in, 9 cm
+4 in, 10 cm
+4 in, 11 cm
+4 in, 12 cm
+5 in, 13 cm
+5 in, 14 cm
+5 in, 14 cm
+6 in, 15 cm
+6 in, 16 cm
+6 in, 17 cm
+7 in, 18 cm
+7 in, 19 cm
+8 in, 20 cm
+8 in, 21 cm
+8 in, 22 cm
+9 in, 24 cm
+10 in, 26 cm
+11 in, 28 cm
+No echo received
+11 in, 29 cm
+11 in, 30 cm
+12 in, 30 cm
+12 in, 32 cm
+12 in, 32 cm
+13 in, 33 cm
+13 in, 34 cm
+13 in, 35 cm
+14 in, 36 cm
+14 in, 37 cm
+15 in, 38 cm
+15 in, 39 cm
+15 in, 39 cm
+15 in, 39 cm
+15 in, 40 cm
+15 in, 40 cm
+16 in, 41 cm
+16 in, 42 cm
+16 in, 42 cm
+16 in, 43 cm
+17 in, 44 cm
+17 in, 44 cm
+17 in, 45 cm
+18 in, 46 cm
+18 in, 47 cm
+18 in, 47 cm
+18 in, 48 cm
+19 in, 48 cm
+19 in, 49 cm
+19 in, 49 cm
+19 in, 50 cm
+20 in, 51 cm
+20 in, 52 cm
+20 in, 52 cm
+20 in, 53 cm
+21 in, 53 cm
+21 in, 54 cm
+21 in, 54 cm
+21 in, 55 cm
+22 in, 56 cm
+22 in, 56 cm
+22 in, 57 cm
+22 in, 57 cm
+22 in, 58 cm
+23 in, 58 cm
+23 in, 59 cm
+23 in, 59 cm
+23 in, 60 cm
+23 in, 60 cm
+23 in, 61 cm
+24 in, 61 cm
+24 in, 62 cm
+24 in, 62 cm
+24 in, 63 cm
+25 in, 64 cm
+25 in, 64 cm
+25 in, 65 cm
+25 in, 65 cm
+25 in, 66 cm
+26 in, 66 cm
+26 in, 67 cm
+26 in, 67 cm
+26 in, 68 cm
+27 in, 69 cm
+27 in, 69 cm
+27 in, 70 cm
+27 in, 71 cm
+28 in, 71 cm
+28 in, 72 cm
+28 in, 72 cm
+28 in, 72 cm
+28 in, 73 cm
+28 in, 73 cm
+29 in, 74 cm
+29 in, 74 cm
+29 in, 74 cm
+29 in, 75 cm
+29 in, 75 cm
+29 in, 76 cm
+29 in, 76 cm
+30 in, 76 cm
+30 in, 77 cm
+30 in, 77 cm
+30 in, 78 cm
+30 in, 78 cm
+30 in, 78 cm
+30 in, 78 cm
+31 in, 79 cm
+31 in, 79 cm
+31 in, 80 cm
+31 in, 80 cm
+31 in, 80 cm
+31 in, 81 cm
+32 in, 81 cm
+32 in, 82 cm
+32 in, 83 cm
+32 in, 83 cm
+32 in, 83 cm
+33 in, 84 cm
+33 in, 85 cm
+33 in, 85 cm
+33 in, 85 cm
+33 in, 86 cm
+34 in, 86 cm
+34 in, 87 cm
+34 in, 87 cm
+34 in, 87 cm
+34 in, 87 cm
+34 in, 88 cm
+34 in, 88 cm
+34 in, 88 cm
+34 in, 88 cm
+34 in, 88 cm
+34 in, 88 cm
+34 in, 87 cm
+34 in, 87 cm
+34 in, 87 cm
+34 in, 88 cm
+34 in, 87 cm
+34 in, 88 cm
+34 in, 87 cm
+34 in, 87 cm
+34 in, 88 cm
+34 in, 88 cm
+34 in, 89 cm
+35 in, 89 cm
+35 in, 89 cm
+35 in, 90 cm
+35 in, 90 cm
+35 in, 90 cm
+35 in, 90 cm
+35 in, 89 cm
+35 in, 90 cm
+35 in, 89 cm
+35 in, 89 cm
+35 in, 89 cm
+35 in, 89 cm
+35 in, 89 cm
+35 in, 90 cm
+35 in, 90 cm
+35 in, 91 cm
+35 in, 91 cm
+36 in, 92 cm
+36 in, 92 cm
+36 in, 92 cm
+36 in, 93 cm
+36 in, 93 cm
+36 in, 94 cm
+37 in, 94 cm
+37 in, 95 cm
+37 in, 95 cm
+37 in, 96 cm
+37 in, 96 cm
+38 in, 97 cm
+38 in, 97 cm
+38 in, 97 cm
+38 in, 98 cm
+38 in, 98 cm
+38 in, 99 cm
+39 in, 99 cm
+39 in, 100 cm
+39 in, 100 cm
+39 in, 100 cm
+39 in, 101 cm
+39 in, 101 cm
+40 in, 102 cm
+40 in, 102 cm
+40 in, 102 cm
+40 in, 103 cm
+40 in, 103 cm
+40 in, 103 cm
+40 in, 104 cm
+40 in, 103 cm
+40 in, 104 cm
+41 in, 104 cm
+41 in, 105 cm
+41 in, 105 cm
+41 in, 106 cm
+41 in, 106 cm
+41 in, 106 cm
+42 in, 107 cm
+42 in, 107 cm
+42 in, 107 cm
+42 in, 108 cm
+42 in, 108 cm
+42 in, 108 cm
+42 in, 109 cm
+42 in, 109 cm
+42 in, 109 cm
+43 in, 110 cm
+43 in, 110 cm
+43 in, 110 cm
+43 in, 111 cm
+43 in, 111 cm
+43 in, 111 cm
+44 in, 112 cm
+44 in, 112 cm
+44 in, 113 cm
+44 in, 113 cm
+44 in, 113 cm
+44 in, 114 cm
+44 in, 114 cm
+44 in, 114 cm
+45 in, 115 cm
+45 in, 115 cm
+45 in, 116 cm
+45 in, 116 cm
+46 in, 117 cm
+46 in, 118 cm
+46 in, 118 cm
+46 in, 119 cm
+46 in, 119 cm
+47 in, 120 cm
+47 in, 120 cm
+47 in, 120 cm
+No echo received
+47 in, 121 cm
+47 in, 121 cm
+48 in, 122 cm
+48 in, 123 cm
+48 in, 124 cm
+48 in, 124 cm
+47 in, 122 cm
+47 in, 121 cm
+47 in, 121 cm
+47 in, 121 cm
+48 in, 122 cm
+48 in, 123 cm
+48 in, 124 cm
+48 in, 124 cm
+49 in, 125 cm
+49 in, 126 cm
+49 in, 126 cm
+50 in, 127 cm
+No echo received
+50 in, 129 cm
+50 in, 129 cm
+51 in, 130 cm
+51 in, 131 cm
+52 in, 133 cm
+51 in, 130 cm
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+66 in, 170 cm
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+61 in, 157 cm
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+59 in, 151 cm
+58 in, 150 cm
+No echo received
+No echo received
+60 in, 154 cm
+No echo received
+58 in, 150 cm
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+55 in, 142 cm
+No echo received
+No echo received
+No echo received
+52 in, 133 cm
+No echo received
+53 in, 135 cm
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+47 in, 121 cm
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+43 in, 112 cm
+No echo received
+No echo received
+No echo received
+40 in, 104 cm
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+No echo received
+40 in, 103 cm
+No echo received
+No echo received
+35 in, 91 cm
+34 in, 88 cm
+39 in, 100 cm
+34 in, 88 cm
+28 in, 73 cm
+25 in, 64 cm
+24 in, 63 cm
+No echo received
+No echo received
+No echo received
+No echo received

@@ -1,0 +1,15 @@
+On Bench (Initial Test)
+Object detected by BOTH (7.05 cm, 57.11 cm). Stopping!
+Object detected by BOTH (8.49 cm, 9.54 cm). Stopping!
+Object detected by BOTH (4.96 cm, 6.48 cm). Stopping!
+Object detected by BOTH (15.07 cm, 8.18 cm). Stopping!
+
+On Bench (Propped Up, Different Distances Responsiveness)
+Object detected by BOTH (40.32 cm, 33.97 cm). Stopping!
+Object detected by BOTH (58.29 cm, 54.06 cm). Stopping!
+Object detected by BOTH (59.85 cm, 56.47 cm). Stopping!
+Object detected by BOTH (47.39 cm, 37.83 cm). Stopping!
+Object detected by BOTH (42.45 cm, 56.72 cm). Stopping!
+Object detected by BOTH (32.74 cm, 28.61 cm). Stopping!
+Object detected by BOTH (44.71 cm, 44.78 cm). Stopping!
+Object detected by BOTH (25.71 cm, 22.42 cm). Stopping!

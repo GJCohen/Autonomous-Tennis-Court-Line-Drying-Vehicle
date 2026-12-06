@@ -1,0 +1,27 @@
+Executing right turn: 90.00 deg
+Turn complete. Resuming forward drive.
+Object detected by BOTH (9.36 cm, 7.37 cm). Stopping!
+Executing right turn: 90.00 deg
+Turn complete. Resuming forward drive.
+Object detected by BOTH (6.84 cm, 9.06 cm). Stopping!
+Executing right turn: 90.00 deg
+
+Executing right turn: 180.00 deg
+Turn complete. Resuming forward drive.
+Object detected by BOTH (13.33 cm, 10.84 cm). Stopping!
+Executing right turn: 180.00 deg
+Turn complete. Resuming forward drive.
+Object detected by BOTH (7.51 cm, 10.75 cm). Stopping!
+Executing right turn: 180.00 deg
+Turn complete. Resuming forward drive.
+Executing right turn: 180.00 deg
+Turn complete. Resuming forward drive.
+Object detected by BOTH (23.48 cm, 20.43 cm). Stopping!
+Executing right turn: 180.00 deg
+Turn complete. Resuming forward drive.
+Object detected by BOTH (22.64 cm, 16.48 cm). Stopping!
+Executing right turn: 180.00 deg
+Turn complete. Resuming forward drive.
+Object detected by BOTH (20.60 cm, 16.24 cm). Stopping!
+Executing right turn: 180.00 deg
+Turn complete. Resuming forward drive.
