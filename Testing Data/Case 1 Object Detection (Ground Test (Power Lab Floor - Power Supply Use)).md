@@ -2,9 +2,9 @@
 
 
 
-**RUN\_1 (Power Lab Floor - Off Power Supply)**
+* **RUN\_1 (Power Lab Floor - Off Power Supply)**
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 243
 
@@ -34,7 +34,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 792
 
@@ -64,7 +64,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 1374
 
@@ -94,7 +94,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 1973
 
@@ -124,7 +124,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 2563
 
@@ -158,9 +158,9 @@ Complete Stop Triggered
 
 
 
-**Run\_2 (Power Lab Floor - Off Power Supply)**
+* **Run\_2 (Power Lab Floor - Off Power Supply)**
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 242
 
@@ -190,7 +190,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 788
 
@@ -220,7 +220,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 1390
 
@@ -250,7 +250,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 1985
 
@@ -280,7 +280,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 2573
 
@@ -314,9 +314,9 @@ Complete Stop Triggered
 
 
 
-**Run\_3 (Power Lab Floor - Off Power Supply)**
+* **Run\_3 (Power Lab Floor - Off Power Supply)**
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 273
 
@@ -346,7 +346,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 854
 
@@ -376,7 +376,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 1443
 
@@ -406,7 +406,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 2041
 
@@ -436,7 +436,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 2647
 
@@ -470,9 +470,9 @@ Complete Stop Triggered
 
 
 
-**Run\_4 (PL Floor - Off PS)**
+* **Run\_4 (PL Floor - Off PS)**
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 0
 
@@ -502,7 +502,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 294
 
@@ -532,7 +532,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 883
 
@@ -562,7 +562,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 1494
 
@@ -592,7 +592,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 2099
 
@@ -626,9 +626,9 @@ Complete Stop Triggered
 
 
 
-**Run\_5 (PL Floor - Off PS)(Complete)**
+* **Run\_5 (PL Floor - Off PS)(Complete)**
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 0
 
@@ -658,7 +658,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 253
 
@@ -688,7 +688,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 805
 
@@ -718,7 +718,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 1391
 
@@ -748,7 +748,7 @@ Motor PWM:
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 2002
 
@@ -778,7 +778,7 @@ Left: 1890 us
 
 
 
-Left Encoder:
+**Left Encoder:**
 
 &#x20;Counts: 2601
 
